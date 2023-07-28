@@ -80,5 +80,10 @@ You can override this to perform operations on a single element.
 
 ## DatasetOptions
 
-#### delimiter?: string,
-#### headerCol?: number: These many lines will be skipped when reading the data.
+#### delimiter?: string
+
+While parsing this will be used to split a single line. Defaults to ','
+
+#### headerCol?: number
+
+These many lines will be skipped when reading the data. Defaults to 1
