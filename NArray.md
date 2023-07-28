@@ -302,4 +302,5 @@ console.log(k.diag().real);
 
 ## References
 
-- [Transpose is implemented using the logic explained in this answer](https://stackoverflow.com/a/32034565)
+- [Transpose is implemented using the logic explained in this answer](https://stackoverflow.com/a/32034565),
+- [`randn` is implemented using the logic explained in this answer](https://stackoverflow.com/a/36481059)
