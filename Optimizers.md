@@ -8,8 +8,6 @@ This class can be imported from `toynn/optimizers` or `toynn/optimizers/index.js
 
 ## Types of Optimizers
 
-Currently, there is only 1 optimizer that comes pre-built with toynn, GradientDescent.
-
 ### GradientDescent
 
 Alias: GD
