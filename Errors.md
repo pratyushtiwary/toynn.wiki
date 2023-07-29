@@ -44,7 +44,7 @@ Following are the extra functions implemented :
 
 You can use `StatError` class's object to create a custom error.
 
-- use(func: Function): StatErrorReturn : Takes in a function and use it to transform loss value for each row. Can't be chanined,
+- use(func: Function): StatErrorReturn : Takes in a function and use it to transform loss value for each row. Can't be chained,
 
 - apply(func: Function): StatErrorReturn : Takes in a function and use it to compute result value. Can be chained.
 
